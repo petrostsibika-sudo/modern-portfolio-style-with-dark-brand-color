@@ -4,10 +4,10 @@
 $owner_image = 'owner.jpg';
 
 // ========== DATABASE SETUP ==========
-$db_host = 'sql111.infinityfree.com';
-$db_name = 'if0_43559144_portfolio';
+$db_host = ';localhost';
+$db_name = 'user';
 $db_user = 'if0_43559144';
-$db_pass = 'bOgIthSTZiF';
+$db_pass = '';
 
 $form_message = '';
 $pdo = null;
